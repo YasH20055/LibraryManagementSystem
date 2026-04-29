@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="card">
+      <div class="navbar">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="books.php">Books</a>
+        <a href="students.php">Students</a>
+        <a href="issues.php">Issued Books</a>
+        <a href="search.html">Search</a>
+      </div>
+      <h1>Library Management System Report</h1>
+      <h3>Problem Statement</h3>
+      <p>Manual library record keeping is hard to search and maintain. This project provides a small system to store students, books, and issue records.</p>
+      <h3>Objectives</h3>
+      <ul>
+        <li>Create a MySQL schema for student, book, and issue data.</li>
+        <li>Use primary and foreign keys to define table relationships.</li>
+        <li>Write SQL queries for joins and aggregation.</li>
+        <li>Present the model with a simple HTML/CSS frontend and PHP backend.</li>
+      </ul>
+      <h3>ER Diagram</h3>
+      <p><code>Student (Student_ID) —&lt; Issue (Issue_ID) &gt;— Book (Book_ID)</code></p>
+      <p>The `Issue` table connects student records with books that have been issued.</p>
+      <h3>Tables</h3>
+      <ul>
+        <li><strong>Student</strong>: Student_ID, Name, Branch, Semester</li>
+        <li><strong>Book</strong>: Book_ID, Title, Author, Publisher</li>
+        <li><strong>Issue</strong>: Issue_ID, Student_ID, Book_ID, Issue_Date, Return_Date</li>
+      </ul>
+      <h3>Queries</h3>
+      <ol>
+        <li>Show all students.</li>
+        <li>List books issued by a student using a join.</li>
+        <li>Count of books issued per student using aggregation.</li>
+        <li>Show issue records with student and book details.</li>
+      </ol>
+      <h3>Normalization</h3>
+      <p>This project is normalized to 3NF:</p>
+      <ol>
+        <li>1NF: Each table holds atomic values with no duplicate columns.</li>
+        <li>2NF: Non-key columns depend on the whole primary key.</li>
+        <li>3NF: Non-key columns do not depend on other non-key columns.</li>
+      </ol>
+      <h3>Conclusion</h3>
+      <p>The mini library system is beginner-friendly and suitable for viva because it shows a clean database design, practical SQL examples, and a simple frontend interface connected to a PHP backend.</p>
+      <p class="footer">Use <code>books.php</code>, <code>students.php</code>, and <code>issues.php</code> to view live data.</p>
+    </div>
+  </div>
+</body>
+</html>

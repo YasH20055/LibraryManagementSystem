@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+    <div class="card">
+      <div class="navbar">
+        <a href="books.php">Books</a>
+        <a href="students.php">Students</a>
+        <a href="issues.php">Issued Books</a>
+        <a href="report.html">Report</a>
+      </div>
+      <h1>Library Login</h1>
+      <p>Access the mini library management dashboard.</p>
+      <form action="dashboard.html" method="get">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="Enter username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <p class="hint">Use any credentials for demo purposes.</p>
+    </div>
+  </div>
+</body>
+</html>
